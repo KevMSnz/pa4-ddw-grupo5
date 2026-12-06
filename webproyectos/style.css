@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: justify;
+}
+body{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+header{
+    width: 100%;
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo img{
+    width: 100px;
+    vertical-align: middle;
+}
+#menu1 {
+    width: 70%;
+    background-color: red;
+    display: flex;
+    flex: row;
+    flex-wrap: wrap;
+}
+#menu1 a{
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+#menu1 a.activo{
+    background-color: #A61E22;
+    color: #EAF1F7;
+}
+#menu1 a:hover{
+    background-color: rgb(136, 1, 1);
+    color: white;
+    padding: 10px;
+}
+main{
+    width: 100%;
+}
+.cabecera h1{
+    color: #173E6B;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 45px;
+}
+.cabecera p{
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 480px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.cabecera{
+    background-color: rgb(150, 150, 150);
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+   
+}
+#img1 {
+    width: 400px;
+    border: 4px solid white;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.35);
+}
+.cuadro{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-bottom: 1px solid black;
+}
+
+
+.galeria{
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 0 55px 0;
+}
+.filtros{
+    display: flex;
+    gap: 6px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+.filtros button{
+    padding: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #D62828;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.filtros button:hover{
+    background-color: #173E6B;
+    transform: translateY(-3px);
+    box-shadow: 0px 4px 8px rgb(0, 0, 0, 0.25);
+}
+.imagenes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 30px;
+}
+.imagenes article{
+    background-color: #d7dadd;
+    padding: 16px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.imagenes article img{
+    width: 100%;
+    height: 220px;
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+.imagenes article h3{
+    font-size: 19px;
+    font-weight: bold;
+}
+.imagenes article p{
+    line-height: 1.4;
+    color: #222222;
+    font-size: 14px;
+}
+.imagenes article:hover p{
+    color: white;
+
+}
+.imagenes article:hover{
+    transform: translateY(-8px);
+    box-shadow: 0px 10px 20px rgb(0, 0, 0, 0.25);
+    background-color:  #173E6B;
+    color: white;
+}
+
+.mas{
+    width: 88%;
+    max-width: 1200px;
+    margin: 0 auto 55px auto;
+    background-color: #d7dadd;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+.mas div{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+}
+.mas h2{
+    color: #A61E22;
+    font-weight: bold;
+    font-size: 25px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.mas p{
+    padding-bottom: 10px;
+    font-size: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.mas .btn-contactanos{
+    background-color: #173E6B;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px ;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 15px;
+}
+.mas .btn-contactanos:hover{
+    background-color: #A61E22;
+}
+
+
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 5%;
+
+}
+.logo-footer img{
+    width: 150px;
+}
+
+.logo-footer p{
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+.redes-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.redes-footer p {
+    font-size: 12px;
+    margin: 0;
+    text-align: right;
+}
+
+.iconos{
+    display: flex;
+    gap: 8px;
+
+}
+.iconos img{
+    width: 25px;
+    height: 25px;
+}
